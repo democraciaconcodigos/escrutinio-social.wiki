@@ -6,8 +6,7 @@ Por ahora, escrutunio-social es una aplicación web basada en Django, Postgresql
 
 ### Instalación de entorno usando contenedor Docker
  - Instalar docker
- - clonar https://github.com/concristina/escrutinio-ciudadano
-   - Agregarle la carpeta docker de: https://github.com/mgiamberardino/escrutinio-ciudadano
+ - clonar https://github.com/democraciaconcodigos/escrutinio-social/
  - entrar a la carpeta docker y ejecutar docker-compose up
 
 
