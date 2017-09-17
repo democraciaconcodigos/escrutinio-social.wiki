@@ -41,9 +41,9 @@ Se debería permitir subir foto de cualquiera de los documentos que se generan d
 - [#26 Bot de Telegram](https://github.com/democraciaconcodigos/escrutinio-social/issues/26).
 - [#27 Formulario web para carga de documentos.](https://github.com/democraciaconcodigos/escrutinio-social/issues/27)
 
-## Transcripcion / Carga de datos
+## Épica: Transcripción / Carga / Digitalización de datos
 ### Transcripcion
-Llamamos Carga de datos a dar lectura al texto manuscrito en un Acta/Certificado/Telegrama y digitalizarlo para que pueda ser almacenado en la base de datos y computado.
+Llamamos Carga o Digitalización de datos a dar lectura al texto manuscrito en un Acta/Certificado/Telegrama y digitalizarlo para que pueda ser almacenado en la base de datos y computado.
 
  - Opción 1: El voluntario ve toda el acta, y carga cada uno de los valores en el textbox correspondiente
  - Opción 2: El voluntario ve solo una celda del acta, y escribe el valor (tipo captcha). Lo malo de esto es que si el dato no está dentro de la celda, el voluntario no lo ve.
@@ -52,7 +52,6 @@ Llamamos Carga de datos a dar lectura al texto manuscrito en un Acta/Certificado
     - Deep Learning
 
 ### Asignación de acta a Voluntario/Fiscal
-
  - Al Fiscal/Autoridad que subió la imagen debería asignarsele esa mesa para transcribir. 
  - A los Voluntarios que van ingresando deberían asignarseles las mesas que tengan menos lecturas
 
@@ -61,6 +60,14 @@ Llamamos Carga de datos a dar lectura al texto manuscrito en un Acta/Certificado
    - Comparación de la carga con el resto de las cargas para esa misma celda
    - Identificar al usuario que carga por su login o IP
  - Ranking de confianza a voluntarios
+
+### User stories
+ - [#28 Soporte para categorías de cargos / cuerpos de boleta](https://github.com/democraciaconcodigos/escrutinio-social/issues/28).
+ - [#29 Login de voluntarios anónimos](https://github.com/democraciaconcodigos/escrutinio-social/issues/29).
+ - [#30 Mejorar vista para carga de resultados](https://github.com/democraciaconcodigos/escrutinio-social/issues/30).
+ - [#31 Asignación de mesas a voluntarios](https://github.com/democraciaconcodigos/escrutinio-social/issues/31).
+ - [#32 Validación de carga de resultados de mesa](https://github.com/democraciaconcodigos/escrutinio-social/issues/32).
+
 
 ## Visualización
  - Visualización de resultados similar al sitio oficial
