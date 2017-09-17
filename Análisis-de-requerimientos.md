@@ -69,7 +69,7 @@ Llamamos Carga o Digitalización de datos a dar lectura al texto manuscrito en u
  - [#32 Validación de carga de resultados de mesa](https://github.com/democraciaconcodigos/escrutinio-social/issues/32).
 
 
-## Visualización
+## Épica: Visualización de resultados
  - Visualización de resultados similar al sitio oficial
  - Visualización de resultados de cargos locales
  - Visualización por Frente / Interna
