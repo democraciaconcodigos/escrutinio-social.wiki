@@ -22,9 +22,9 @@ En cuanto un fiscal o autoridad de mesa tiene actas, les saca fotos y las "sube"
  - Importar mesas / escuelas. ¿ de que formato?
  - Provincias / ciudades
 
-## Subida de Imágenes
+## Épica: Subida de Documentos
 
-En cuanto un fiscal o autoridad de mesa tiene actas, les saca fotos y las "sube" via web/app (o las manda a un mail o por whatsapp). Lo ideal es que al subir la imagen se haga un etiquetado mínimo (de qué distrito/mesa es)
+En cuanto un fiscal o autoridad de mesa tiene actas, les saca fotos y las "sube" via web/app (o las manda a un mail o por whatsapp). Lo ideal es que al subir la imagen se haga un etiquetado mínimo (de qué distrito/mesa es).
 
 ### Tipos de documentos que se pueden subir
 Sería bueno que varios partidos y autoridades de mesa usen el sistema, por lo que podrían subirse varias imágenes de un mismo documento. 
@@ -35,6 +35,11 @@ Se debería permitir subir foto de cualquiera de los documentos que se generan d
  - Telegrama,
  - ¿Acta de fiscal? Esta es la copia que se lleva cada fiscal, que probablemente también tenga la firma de los otros fiscales y el presidente
 
+### User stories
+- [#24 Implementar API REST](https://github.com/democraciaconcodigos/escrutinio-social/issues/24).
+- [#25 Aplicación mobile (Android)](https://github.com/democraciaconcodigos/escrutinio-social/issues/25). 
+- [#26 Bot de Telegram](https://github.com/democraciaconcodigos/escrutinio-social/issues/26).
+- [#27 Formulario web para carga de documentos.](https://github.com/democraciaconcodigos/escrutinio-social/issues/27)
 
 ## Transcripcion / Carga de datos
 ### Transcripcion
