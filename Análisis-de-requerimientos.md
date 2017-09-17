@@ -76,6 +76,12 @@ Llamamos Carga o Digitalización de datos a dar lectura al texto manuscrito en u
  - Geo-Visualización sobre mapa http://democraciaconcodigos.github.io/proyectos/
  - Tablero de control: Permite visualizar una tabla con todas las mesas de una región (ciudad) coloreandolas por estado (sin foto, foto subida pero no transcripta, menos de N=3 transcripciones, más de N transcripciones)
 
+## Épica: Dashboard
+ - Panel de estado de mesas: cuáles tienen actas ya subidas y cuáles no; cuáles mesas fueron fiscalizadas, cuales no, y cuales presentan ambigüedades o conflictos.
+ - Usuarios online, usuarios diferentes.
+ - Cantidad de mesas cargadas
+ - Cantidad de mesas "en espera"
+ - Visualización sintética de resultados: ej, porcentaje de las dos primeras fuerzas hasta el momento por categoría.
 
 ## Comparación con sistema oficial
  - Buscar algún proyecto existente que haga esto
