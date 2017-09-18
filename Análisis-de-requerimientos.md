@@ -82,6 +82,14 @@ Llamamos Carga o Digitalización de datos a dar lectura al texto manuscrito en u
  - Cantidad de mesas cargadas
  - Cantidad de mesas "en espera"
  - Visualización sintética de resultados: ej, porcentaje de las dos primeras fuerzas hasta el momento por categoría.
+ - Estadisticas y control
+   - Vista de datos por usuario:
+     - Qué mesas cargó un usuario determinado, con enlace a "la carga"
+     - Para cada "carga" de un usuario, mostrar un indicador que informe sobre la ¿exactitud? es esa carga.
+   - Vista de datos por Mesa: lista de usuario que cargaron datos para esa mesa, con enlace a "la carga" e indicador de la ¿exactitud? de cada carga.
+   - Vista de usuarios y confianza: Lista los usuarios que están dentro de las cargas confiables y usuarios con cargas no confiables
+   - Vista de mesas y resumen de cargas iguales (confiables) vs cargas distintas
+
 
 ## Comparación con sistema oficial
  - Buscar algún proyecto existente que haga esto
