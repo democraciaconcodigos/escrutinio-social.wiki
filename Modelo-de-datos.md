@@ -2,7 +2,7 @@
 
 Actualmente esta este el diagrama de modelos 
 
-![](https://yuml.me/9279f399)
+![](https://yuml.me/1b16581c)
 
 ## Descripción
 
