@@ -62,6 +62,7 @@ Llamamos Carga o Digitalización de datos a dar lectura al texto manuscrito en u
  - Ranking de confianza a voluntarios
 
 ### User stories
+ - [#34 transcripciones adicionales para una misma mesa]https://github.com/democraciaconcodigos/escrutinio-social/issues/34). 
  - [#28 Soporte para categorías de cargos / cuerpos de boleta](https://github.com/democraciaconcodigos/escrutinio-social/issues/28).
  - [#29 Login de voluntarios anónimos](https://github.com/democraciaconcodigos/escrutinio-social/issues/29).
  - [#30 Mejorar vista para carga de resultados](https://github.com/democraciaconcodigos/escrutinio-social/issues/30).
