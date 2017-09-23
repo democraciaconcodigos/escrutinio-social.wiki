@@ -7,10 +7,15 @@ Por ahora, escrutunio-social es una aplicación web basada en Django, Postgresql
 Existen dos posibilidades para crear el entorno de desarrollo: utilizando Docker (instala la base de datos de Postgres) o bien mediante virtualenv y utilizando el Postgres instalado en el sistema operativo.
  
 ### Instalación de entorno usando contenedor Docker
+
+Para levantar el proyecto necesitamos contar con docker (https://docs.docker.com/engine/installation/) y docker-compose (https://docs.docker.com/compose/install/).
+
  - Instalar docker
  - clonar https://github.com/democraciaconcodigos/escrutinio-social/
  - entrar a la carpeta docker y ejecutar docker-compose up
 
+Luego de la instalación la aplicación queda levantada para acceder mediante la dirección http://localhost:8000/
+Ingresar a la misma con el usuario admin/admin 
 
 ##  Enviar PR
 
