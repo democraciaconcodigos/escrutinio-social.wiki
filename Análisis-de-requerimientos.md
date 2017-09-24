@@ -12,6 +12,7 @@ En cuanto un fiscal o autoridad de mesa tiene actas, les saca fotos y las "sube"
   - Voluntario identificado (puede ser un fiscal)
   - Voluntario anónimo (se puede pedir login con google o facebook ¿? )
 - Fiscales: suben/envian (mecanismo/s a definir) fotos de los documentos asociados a una mesa que permiten la carga de datos. 
+- Centro de cómputos: estan asociados a una lista o partido, pueden cargar resultados parciales para una mesa y pueden prescindir de las imágenes/documentos asociados a la misma.   
 
 # Etapas de Funcionamiento
 ## Configuración de entidades
@@ -68,12 +69,13 @@ Llamamos Carga o Digitalización de datos a dar lectura al texto manuscrito en u
  - [#30 Mejorar vista para carga de resultados](https://github.com/democraciaconcodigos/escrutinio-social/issues/30).
  - [#31 Asignación de mesas a voluntarios](https://github.com/democraciaconcodigos/escrutinio-social/issues/31).
  - [#32 Validación de carga de resultados de mesa](https://github.com/democraciaconcodigos/escrutinio-social/issues/32).
-
+ - [#36 Carga de datos en Centro de Cómputos](https://github.com/democraciaconcodigos/escrutinio-social/issues/36)
 
 ## Épica: Visualización de resultados
  - Visualización de resultados similar al sitio oficial
  - Visualización de resultados de cargos locales
  - Visualización por Frente / Interna
+ - Visualización de Resultados cargados por los fiscales de una determinada fuerza política.
  - Geo-Visualización sobre mapa http://democraciaconcodigos.github.io/proyectos/
  - Tablero de control: Permite visualizar una tabla con todas las mesas de una región (ciudad) coloreandolas por estado (sin foto, foto subida pero no transcripta, menos de N=3 transcripciones, más de N transcripciones)
 
