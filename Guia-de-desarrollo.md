@@ -17,6 +17,49 @@ Para levantar el proyecto necesitamos contar con docker (https://docs.docker.com
 Luego de la instalación la aplicación queda levantada para acceder mediante la dirección http://localhost:8000/
 Ingresar a la misma con el usuario admin/admin 
 
+### Instalación tradicional usando virtualenv y Postgres local
+
+#### Crear un virtualenv
+`virtualenv env --python=pyton3.6`
+
+`source env/bin/activate`
+
+#### instalar requirements.txt
+`pip install -r requirements.txt`
+
+#### Postgres
+Instalar postgres. En Debian/Ubuntu:
+`sudo apt-get install postgresql`
+
+crear base de datos postgres
+`$ sudo su - postgres`
+
+`CREATE USER nombre_usuario WITH password 'password123456'`
+`CREATE DATABASE nombre_database WITH OWNER nombre_usuario;`
+
+y configurar los datos en escrutinio_social/settings.py
+`DATABASES = {`
+    `'default': {`
+        `'ENGINE': 'django.db.backends.postgresql',`
+        `'NAME': 'nombre_database',`
+        `'USER': 'nombre_usuario',`
+        `'PASSWORD': 'password123456',`
+        `'HOST': '127.0.0.1',`
+        `'PORT': '5432',`
+    `}`
+`}`
+#### Django
+
+`python manage.py migrate`
+
+cargar fixtures 
+`python manage.py loaddata fixtures/*`
+
+ejecutar servidor
+`python manage.py runserver`
+
+Un superusuario _admin_ con clave _admin_ se habrá cargado
+
 ##  Enviar PR
 
 Git PRs
