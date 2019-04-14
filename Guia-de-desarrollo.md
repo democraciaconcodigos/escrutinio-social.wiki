@@ -39,6 +39,7 @@ Instalar postgres. En Debian/Ubuntu:
 crear base de datos postgres
 
 `$ sudo su - postgres`
+
 `$ psql`
 
 `CREATE USER nombre_usuario WITH password 'password123456'`
