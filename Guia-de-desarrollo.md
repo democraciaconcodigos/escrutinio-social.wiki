@@ -29,7 +29,7 @@ Ingresar a la misma con el usuario admin/admin
 
 además hay que instalar GDAL. Dessde el sistema operativo se instala:
 
-`sudo apt-get install  python-gdal`
+`sudo apt-get install python-gdal`
 
 #### Postgres
 Instalar postgres. En Debian/Ubuntu:
@@ -39,6 +39,7 @@ Instalar postgres. En Debian/Ubuntu:
 crear base de datos postgres
 
 `$ sudo su - postgres`
+`$ psql`
 
 `CREATE USER nombre_usuario WITH password 'password123456'`
 
