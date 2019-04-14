@@ -20,7 +20,7 @@ Ingresar a la misma con el usuario admin/admin
 ### Instalación tradicional usando virtualenv y Postgres local
 
 #### Crear un virtualenv
-`virtualenv env --python=pyton3.6`
+`virtualenv env --python=python3.6`
 
 `source env/bin/activate`
 
