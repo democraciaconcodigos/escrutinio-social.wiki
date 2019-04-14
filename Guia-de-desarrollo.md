@@ -48,25 +48,19 @@ crear base de datos postgres
 
 y configurar los datos en escrutinio_social/settings.py
 
-`DATABASES = {`
+```
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'nombre_database',
+        'USER': 'nombre_usuario',
+        'PASSWORD': 'password123456',
+        'HOST': '127.0.0.1',
+        'PORT': '5432',
+    }
+}
+```
 
-    `'default': {`
-
-        `'ENGINE': 'django.db.backends.postgresql',`
-
-        `'NAME': 'nombre_database',`
-
-        `'USER': 'nombre_usuario',`
-
-        `'PASSWORD': 'password123456',`
-
-        `'HOST': '127.0.0.1',`
-
-        `'PORT': '5432',`
-
-    `}`
-
-`}`
 #### Django
 
 `python manage.py migrate`
